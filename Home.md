@@ -22,3 +22,5 @@ To harness the power of Livewire Table, simply:
 - Extend and Configure: Extend the LivewireTable component class and override a few methods to tailor your table to your project's unique requirements.
 
 Livewire Table is your go-to solution for creating beautiful, interactive, and highly functional tables in Livewire-based web applications. Get started today and take your table presentation to the next level!
+
+# Installation & Basic Usage
