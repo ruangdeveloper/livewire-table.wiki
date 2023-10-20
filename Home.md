@@ -1,6 +1,6 @@
-## Livewire Table from Ruang Developer
+# What is Livewire Table?
 
-Create stunning and interactive tables effortlessly with Livewire Table, a versatile and customizable package designed for seamless integration with Livewire. Whether you prefer the sleek styles of Bootstrap 5 or the modern aesthetics of Tailwind, Livewire Table lets you choose and customize your table's appearance to suit your project's unique needs.
+Livewire Table is a powerful package that simplifies the creation of beautiful and interactive tables within your Livewire-based web applications. This package offers a seamless integration with Livewire, a full-stack framework for building dynamic interfaces in Laravel. With Livewire Table, you can effortlessly enhance your data presentation, allowing users to interact with and explore your data in a user-friendly and visually appealing manner. Whether you prefer the sleek styles of Bootstrap 5 or the modern aesthetics of Tailwind, Livewire Table lets you choose and customize your table's appearance to suit your project's unique needs.
 
 ## Key Features:
 
