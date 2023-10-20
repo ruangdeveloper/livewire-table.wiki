@@ -2,7 +2,7 @@
 
 Livewire Table is a powerful package that simplifies the creation of beautiful and interactive tables within your Livewire-based web applications. This package offers a seamless integration with Livewire, a full-stack framework for building dynamic interfaces in Laravel. With Livewire Table, you can effortlessly enhance your data presentation, allowing users to interact with and explore your data in a user-friendly and visually appealing manner. Whether you prefer the sleek styles of Bootstrap 5 or the modern aesthetics of Tailwind, Livewire Table lets you choose and customize your table's appearance to suit your project's unique needs.
 
-## Key Features:
+# Key Features:
 
 - Livewire Integration: Easily build dynamic and interactive tables using the power of Livewire.
 - Bootstrap 5 or Tailwind Styles: Select from two popular CSS frameworks to style your tables or customize based on your needs.
@@ -14,7 +14,7 @@ Livewire Table is a powerful package that simplifies the creation of beautiful a
 - Exporting: Easily export table data to popular formats such as CSV, Excel, or PDF for data analysis or reporting.
 - Dynamic Column Selection: Allow users to customize which columns are displayed, providing flexibility and a personalized experience.
 
-## Get Started in Minutes:
+# Get Started in Minutes:
 
 To harness the power of Livewire Table, simply:
 
