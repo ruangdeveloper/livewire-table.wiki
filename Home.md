@@ -1,4 +1,4 @@
-# Livewire Table from Ruang Developer
+## Livewire Table from Ruang Developer
 
 Create stunning and interactive tables effortlessly with Livewire Table, a versatile and customizable package designed for seamless integration with Livewire. Whether you prefer the sleek styles of Bootstrap 5 or the modern aesthetics of Tailwind, Livewire Table lets you choose and customize your table's appearance to suit your project's unique needs.
 
